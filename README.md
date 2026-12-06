@@ -30,6 +30,16 @@ Port of Spongebob: Battle for Bikini Bottom for PSVita based off [the decompilat
 
 ## Changelog
 
+### v.1.3
+
+- Fixed a potential crash in the touchscreen options menu when changing MSAA with post-processing enabled.
+- Fixed cases where the Jellyfish Fields slide music would fail to play after a respawn or when revisiting the area.
+- Softened Bloom post-processing effect in menus and loading screens to mitigate oversaturation.
+- Reduced the double edges artifacts Bloom post-processing effect could cause during gameplay.
+- Fixed the countdown ticking sound getting stuck after starting a second timed challenge in Rock Bottom.
+- Fixed the rooftop bus stop sign in Downtown Bikini Bottom losing its glow at certain camera angles.
+- Restored iridescent reflections for Bubble Bash, Bubble Bounce, Bubble Bowl, and Cruise Bubble.
+
 ### v.1.2
 
 - Added a new PostFX effect (Bloom) that mimics the bloom effect present in the Xbox version of the game.
